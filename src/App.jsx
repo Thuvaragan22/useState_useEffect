@@ -10,7 +10,7 @@ const App = () => {
     try {
       const response = await fetch(url);
       const data = await response.json();
-      setUsers(data);
+      setUsers(data.slice(0,16));
       setLoading(false);
     } catch (error) {
       console.error("Error fetching data:", error);
